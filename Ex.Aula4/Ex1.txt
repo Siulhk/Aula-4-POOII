@@ -1,0 +1,1 @@
+Todos os tiques foram impressos antes do taque, já que removemos o que fazia uma thread esperar pela outra para executar sua tarefa.
